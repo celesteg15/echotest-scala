@@ -1,8 +1,8 @@
 package edu.luc.cs.cs371.echo
 package impl
 
-import org.junit.*
-import Assert.*
+import org.junit.Test
+import org.junit.Assert.*
 
 import java.io.{ByteArrayOutputStream, PrintStream}
 import scala.jdk.CollectionConverters.*
@@ -34,7 +34,7 @@ class EchoJUnit:
   @Test
   def testSimpleUsingList: Unit =
     val echos = List(new SimpleEcho)
-    val result = echos(1).echo("")
+    val result = echos(0).echo("")
     assertEquals("", result)
 
   @Test
